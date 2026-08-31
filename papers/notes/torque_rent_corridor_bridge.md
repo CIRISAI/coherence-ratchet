@@ -98,16 +98,21 @@ electromagnetic, gravitational, and entanglement accounting — the same interio
 by the instrument rather than posited. CC can retire the ρ̄ corridor completely, as
 #17 asks, without losing one theorem of two-sidedness.
 
-## The owed brick
+## The owed brick — PAID (2026-08-31, same day)
 
 One formal step is named and owed rather than claimed: mechanizing the stasis
 instance beside the rent clause in a shared formal tree — a small model in which
 (a) zero payment decays (imported: `unpaid_decays`), (b) the pure-cost-minimizing
 selector's choice is the identity world (the stasis instance, currently an exact
 demonstration but not a Lean theorem), and (c) the interior is non-empty (a
-maintained, fixed-point-free witness). Until that file compiles, the rigidity wall's
-Lean status is "exact demonstration, mechanization owed" — stated here so the gap is
-a line item and not a blur.
+maintained, fixed-point-free witness). *[Addendum, hours later: the brick compiles and its audit gate is green.
+CIRISOntology `Core/Corridor.lean` (commit 9795af7): `stasis_wall`
+(rent-minimization selects uniquely the contentless world), `living_rent_pos`
+(the interior is rented), `corridor_inhabited` (any positive amount held steady
+forever by paying its own rent) — composed directly on `Core/Maintenance.lean`'s
+`step`, sorry-free, standard axioms only, #print-axioms pinned in the seed's
+AxiomAudit. The rigidity wall's Lean status is now PROVED ON THE MODEL, in the
+same file family as the dissolution wall.]*
 
 ## Kills for this bridge itself
 
